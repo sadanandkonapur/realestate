@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Real Estate - Find Your Perfect Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🏠 Premium Real Estate</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#listings">Properties</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="client-dashboard.html" class="btn-login">Client Portal</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Find Your Dream Property</h2>
+            <p>Discover the most luxurious and affordable properties in your area</p>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search by location, type, or price range">
+                <button id="searchBtn" class="btn-primary">Search Now</button>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Quick Filters -->
+    <section class="quick-filters">
+        <div class="container">
+            <h3>Quick Search Filters</h3>
+            <div class="filters">
+                <button class="filter-btn active" data-type="all">All Properties</button>
+                <button class="filter-btn" data-type="house">Houses</button>
+                <button class="filter-btn" data-type="apartment">Apartments</button>
+                <button class="filter-btn" data-type="commercial">Commercial</button>
+                <button class="filter-btn" data-type="luxury">Luxury</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Listings -->
+    <section id="listings" class="listings-section">
+        <div class="container">
+            <h2>Featured Properties</h2>
+            <div class="listings-grid" id="listingsGrid">
+                <!-- Properties will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stat-card">
+                <h3>15,000+</h3>
+                <p>Active Properties</p>
+            </div>
+            <div class="stat-card">
+                <h3>50,000+</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-card">
+                <h3>$2.5B+</h3>
+                <p>Total Sales</p>
+            </div>
+            <div class="stat-card">
+                <h3>99%</h3>
+                <p>Satisfaction Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <h2>Why Choose Premium Real Estate?</h2>
+                <div class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h4>Expert Analysis</h4>
+                        <p>Professional market analysis and property valuation</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏆</div>
+                        <h4>Best Deals</h4>
+                        <p>Access to exclusive properties and negotiated prices</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h4>Fast Process</h4>
+                        <p>Quick transactions with legal support and guidance</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤝</div>
+                        <h4>24/7 Support</h4>
+                        <p>Dedicated agents available anytime to assist you</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Your Phone" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>📍 Address</h4>
+                        <p>123 Real Estate Street, City, Country</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📞 Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📧 Email</h4>
+                        <p>info@premiumrealestate.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>⏰ Hours</h4>
+                        <p>Mon - Fri: 9AM - 6PM<br>Sat: 10AM - 4PM<br>Sun: Closed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Premium Real Estate. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon">f</a>
+                <a href="#" class="social-icon">t</a>
+                <a href="#" class="social-icon">in</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Property Modal -->
+    <div id="propertyModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

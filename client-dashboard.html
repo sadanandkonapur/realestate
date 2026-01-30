@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Dashboard - Premium Real Estate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🏠 Premium Real Estate</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Back to Home</a></li>
+                <li><span class="user-greeting" id="userGreeting">Welcome</span></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dashboard Container -->
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-menu">
+                <a href="#" class="menu-item active" data-section="overview">
+                    📊 Dashboard Overview
+                </a>
+                <a href="#" class="menu-item" data-section="favorites">
+                    ❤️ My Favorites
+                </a>
+                <a href="#" class="menu-item" data-section="applications">
+                    📋 My Applications
+                </a>
+                <a href="#" class="menu-item" data-section="viewings">
+                    🗓️ Scheduled Viewings
+                </a>
+                <a href="#" class="menu-item" data-section="profile">
+                    👤 My Profile
+                </a>
+                <a href="#" class="menu-item" data-section="documents">
+                    📄 Documents
+                </a>
+                <a href="#" class="menu-item" data-section="messages">
+                    💬 Messages
+                </a>
+                <hr>
+                <a href="#" id="logoutBtn" class="menu-item logout">
+                    🚪 Logout
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <!-- Dashboard Overview Section -->
+            <section id="overview" class="dashboard-section active">
+                <h2>Dashboard Overview</h2>
+                <div class="stats-dashboard">
+                    <div class="stat-box">
+                        <div class="stat-value" id="favoriteCount">0</div>
+                        <div class="stat-label">Favorite Properties</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value" id="applicationCount">0</div>
+                        <div class="stat-label">Active Applications</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value" id="viewingCount">0</div>
+                        <div class="stat-label">Scheduled Viewings</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value" id="budgetDisplay">--</div>
+                        <div class="stat-label">My Budget</div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <h3>Recent Favorites</h3>
+                        <div id="recentFavorites" class="property-list">
+                            <p>No favorites yet. Start exploring properties!</p>
+                        </div>
+                    </div>
+                    <div class="dashboard-card">
+                        <h3>Upcoming Viewings</h3>
+                        <div id="upcomingViewings" class="viewing-list">
+                            <p>No viewings scheduled.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Favorites Section -->
+            <section id="favorites" class="dashboard-section">
+                <h2>My Favorite Properties</h2>
+                <div class="action-buttons">
+                    <button class="btn-secondary" id="clearFavoritesBtn">Clear All Favorites</button>
+                </div>
+                <div id="favoritesList" class="favorites-grid">
+                    <p>No favorites added yet.</p>
+                </div>
+            </section>
+
+            <!-- Applications Section -->
+            <section id="applications" class="dashboard-section">
+                <h2>My Applications</h2>
+                <div class="applications-table">
+                    <table id="applicationsTable">
+                        <thead>
+                            <tr>
+                                <th>Property</th>
+                                <th>Applied Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="applicationsBody">
+                            <tr><td colspan="4" style="text-align: center;">No applications yet.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Viewings Section -->
+            <section id="viewings" class="dashboard-section">
+                <h2>Scheduled Viewings</h2>
+                <div id="viewingsList" class="viewings-grid">
+                    <p>No viewings scheduled yet.</p>
+                </div>
+            </section>
+
+            <!-- Profile Section -->
+            <section id="profile" class="dashboard-section">
+                <h2>My Profile</h2>
+                <form id="profileForm" class="profile-form">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="profileName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="profileEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" id="profilePhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Budget (Max Price)</label>
+                        <input type="number" id="profileBudget" placeholder="Enter your budget">
+                    </div>
+                    <div class="form-group">
+                        <label>Preferred Property Type</label>
+                        <select id="profileType">
+                            <option value="">Select Type</option>
+                            <option value="house">House</option>
+                            <option value="apartment">Apartment</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="luxury">Luxury</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>City/Location</label>
+                        <input type="text" id="profileLocation" placeholder="Your preferred location">
+                    </div>
+                    <button type="submit" class="btn-primary">Save Changes</button>
+                </form>
+            </section>
+
+            <!-- Documents Section -->
+            <section id="documents" class="dashboard-section">
+                <h2>My Documents</h2>
+                <div class="documents-list">
+                    <div class="document-item">
+                        <div class="doc-info">
+                            <h4>📄 Government ID</h4>
+                            <p>Required for property applications</p>
+                        </div>
+                        <button class="btn-secondary">Upload</button>
+                    </div>
+                    <div class="document-item">
+                        <div class="doc-info">
+                            <h4>📄 Proof of Income</h4>
+                            <p>For loan verification</p>
+                        </div>
+                        <button class="btn-secondary">Upload</button>
+                    </div>
+                    <div class="document-item">
+                        <div class="doc-info">
+                            <h4>📄 Bank Statements</h4>
+                            <p>Financial verification</p>
+                        </div>
+                        <button class="btn-secondary">Upload</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Messages Section -->
+            <section id="messages" class="dashboard-section">
+                <h2>Messages</h2>
+                <div class="messages-container">
+                    <div class="messages-list" id="messagesList">
+                        <p>No messages yet.</p>
+                    </div>
+                    <div class="message-compose">
+                        <h4>Send Message to Agent</h4>
+                        <form id="messageForm">
+                            <textarea id="messageText" placeholder="Type your message..." required></textarea>
+                            <button type="submit" class="btn-primary">Send</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
