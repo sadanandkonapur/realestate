@@ -116,9 +116,9 @@ function createPropertyCard(property) {
             <div class="property-footer">
                 <div class="property-price">${formattedPrice}</div>
                 <div class="property-actions">
-                    <button class="btn-view" onclick="viewProperty(${property.id})" aria-label="View details for ${property.title}">
+                    <a class="btn-view" href="property.html?id=${property.id}" aria-label="View details for ${property.title}">
                         View Details
-                    </button>
+                    </a>
                 </div>
             </div>
         </div>
@@ -155,13 +155,11 @@ function handleFavorite(propertyId) {
  * @param {number} propertyId - Property ID
  */
 function viewProperty(propertyId) {
-    // Use the new PropertyModal from modal.js
-    if (typeof openPropertyModal === 'function') {
-        openPropertyModal(propertyId);
-    } else {
-        // Fallback to detail page
-        window.location.href = `property.html?id=${propertyId}`;
-    }
+    const property = propertiesData.find(p => p.id === propertyId);
+    if (!property) return;
+    
+    // Navigate to property detail page
+    window.location.href = `property.html?id=${propertyId}`;
 }
 
 /**
